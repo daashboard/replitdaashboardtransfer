@@ -1,0 +1,1 @@
+ALTER TABLE public.vehicle_profiles ADD COLUMN test_drive_notes TEXT;

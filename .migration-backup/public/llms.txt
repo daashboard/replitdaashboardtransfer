@@ -1,0 +1,36 @@
+# Average Auto Shopper
+
+> Free car-buying tools, calculators, and guides that help shoppers negotiate smarter at the dealership.
+
+Average Auto Shopper (daashboard) gives car shoppers a private workspace to research vehicles, audit out-the-door pricing, compare loan scenarios, and learn the dealership playbook before they sign anything.
+
+## Pages
+
+- [Home](/): Overview of daashboard and the car-buying toolkit.
+- [About](/about): Mission and the team behind Average Auto Shopper.
+- [Help](/help): How to use daashboard and answers to common questions.
+- [Quick Start](/quick-start): Fast onboarding for new shoppers.
+- [Brand Quiz](/quiz): Find car brands that match your priorities.
+- [Upgrade](/upgrade): Pricing and premium features.
+- [Privacy Policy](/privacy-policy): How user data is handled.
+
+## Tools
+
+- [Tools Hub](/tools): All calculators and shopper utilities.
+- [Affordability Calculator](/tools/affordability): Estimate the car payment you can actually afford.
+- [Interest Rate Calculator](/tools/interest-rate): Compare APRs and total loan cost.
+- [Out-the-Door Price Calculator](/calculators/out-the-door-price): Estimate total OTD cost with taxes and fees by state.
+
+## Knowledge
+
+- [Knowledge Base](/knowledge): 21-topic guide covering the full car-buying process.
+- [Glossary](/glossary): Plain-English definitions of dealership and financing terms.
+- [Foundations](/foundations): Short video lessons on car-buying fundamentals.
+
+## Blog
+
+- [Blog](/blog): Articles on negotiation, financing, and avoiding dealer traps.
+
+## Optional
+
+- [Sign In](/auth): Account access for the daashboard workspace.

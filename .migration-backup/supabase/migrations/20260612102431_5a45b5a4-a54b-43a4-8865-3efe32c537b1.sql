@@ -1,0 +1,1 @@
+ALTER TABLE public.otd_scenarios ADD COLUMN status text NOT NULL DEFAULT 'draft' CHECK (status IN ('draft', 'saved'));

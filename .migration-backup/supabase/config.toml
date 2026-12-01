@@ -1,0 +1,25 @@
+project_id = "rllrdrinqdqycglmlvtb"
+
+[functions.evaluate-budget]
+verify_jwt = false
+
+[functions.verify-preview-password]
+verify_jwt = false
+
+[functions.avery-chat]
+verify_jwt = false
+
+[functions.avery-disclaimer-analyst]
+verify_jwt = false
+
+[functions.dealer-sentiment]
+verify_jwt = false
+
+[functions.text-to-speech]
+verify_jwt = false
+
+[functions.youtube-metadata]
+verify_jwt = false
+
+[functions.resolve-tiktok-links]
+verify_jwt = false

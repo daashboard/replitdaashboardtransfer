@@ -1,0 +1,1 @@
+ALTER TABLE public.beta_applications ADD COLUMN IF NOT EXISTS purchase_timeline TEXT;

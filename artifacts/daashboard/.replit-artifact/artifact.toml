@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Average Auto Shopper – Daashboard"
+description = "Daashboard is a car-buying toolkit for everyday shoppers. It helps users organize dealership quotes, calculate out-the-door prices, track vehicle profiles, analyze disclaimers, manage budgets, and negotiate with confidence — independent of any dealer."
+version = "1.0.0"
+id = "artifacts/daashboard"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24964
+
+[services.development]
+run = "pnpm --filter @workspace/daashboard run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/daashboard", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/daashboard/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24964"
+BASE_PATH = "/"

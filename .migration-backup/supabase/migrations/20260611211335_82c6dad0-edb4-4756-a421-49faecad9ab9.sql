@@ -1,0 +1,1 @@
+ALTER TABLE public.dealer_sentiment_cache ADD COLUMN IF NOT EXISTS platform_ratings jsonb NOT NULL DEFAULT '[]'::jsonb;

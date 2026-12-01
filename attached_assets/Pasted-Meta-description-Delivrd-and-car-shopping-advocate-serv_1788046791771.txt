@@ -1,0 +1,55 @@
+Meta description: Delivrd and car shopping advocate services can't dismantle franchise laws or fix the car-buying experience; only prepared shoppers can. Here is the hard truth about why the dealership model stays broken, and what actually creates leverage.
+Delivrd Can't Change the Auto Industry. Consumers Can.
+I'm going to say something that's going to make some people mad: car shoppers are partly to blame for how miserable car shopping has become.
+Not entirely. Dealers built a system optimized for friction and profit maximization, and entrenched state franchise laws protect that system from the kind of market disruption that would normally overhaul it. That reality is real, and it is not going anywhere soon. But the other half of this equation is the shoppers—and we don't talk about that half nearly enough.
+The Political and Economic Fortress Advocates Can't Crack
+There is a growing narrative online—fueled by live streams and social media clips from services like Delivrd—that aggressive negotiation advocates can somehow force dealerships into broad price transparency, dismantle dealer markups, or lobby state franchise laws out of existence.
+It is a compelling story, but it collides directly with how automotive retail actually works:
+ * State Franchise Protections Are Politically Bulletproof: State dealer franchise laws are among the most deeply entrenched commercial statutes in the country. State dealer associations and the National Automobile Dealers Association (NADA) wield massive legislative influence, defending local tax revenues and jobs. When multi-billion-dollar OEMs like Tesla, Rivian, and Ford have spent over a decade and hundreds of millions of dollars in litigation just to carve out narrow direct-to-consumer exemptions in select states, a boutique concierge service simply does not have the statutory or political leverage to force legislative revision.
+ * Dealerships Exist to Maximize Return on Capital: Dealerships are not public utilities. Expecting a privately owned business to voluntarily adopt uniform, transparent pricing ignores basic retail economics. The traditional dealership model relies on price discrimination—charging different prices to different buyers based on their negotiation leverage and market knowledge.
+ * The F&I Profit Engine: Dealerships generate the bulk of their net profit not on the front-end vehicle spread, but in the Finance and Insurance (F&I) office through interest rate markups (reserve), extended warranties, GAP insurance, and dealer accessories. A dealer is structured from the ground up to protect those margins.
+Advocacy Services Aren't a Fix. They're an Avoidance Strategy.
+Services like Delivrd exist because shopping for a car feels unbearable, and paying someone to make it go away feels like immediate relief. I understand the appeal. But outsourcing a phone call does not shift structural power back to consumers—it merely rents temporary protection for a single transaction.
+Every person who outsources the process is one less person pushing back directly on the floor. Advocates do not reform the system; they operate entirely within it as downstream retail customers.
+| Dimension | Concierge & Advocate Model (e.g., Delivrd) | National Retail Reality |
+|---|---|---|
+| Transaction Volume | Hundreds of deals per month | ~15–16 million new retail vehicles sold annually |
+| Dealer Dynamic | Negotiates remotely; risks dealer blacklists or broker fee caps | Deals with massive, continuous in-person foot traffic |
+| Systemic Impact | Individual transactional relief | Systemic reliance on traditional retail walk-ins |
+| Structural Position | Intermediary buyer representative | Bound by state franchise laws and manufacturer franchise agreements |
+To be clear, this isn't a shot at Delivrd or at Tomi Mikula as an individual. Tomi says this openly on his streams: he doesn't have a secret proprietary trick that an everyday buyer couldn't execute on their own. What he sells is time, anxiety reduction, and transactional execution for buyers who prefer to pay a fee to avoid the grind.
+That is an honest commercial pitch, and for some buyers, it makes financial sense. But let's not confuse a paid concierge transaction with an industry revolution. The real skill set behind getting a fair deal is entirely learnable and available to anyone willing to prepare.
+The Habits That Keep This Industry Broken
+Here's where I lose some people, and that's fine. These are the patterns that play out constantly on dealership showroom floors, and they are patterns shoppers have full power to stop:
+ * Paying Over MSRP: Markups only exist because buyers sign the contracts. Every dollar paid above window sticker signals to the dealer network that artificial scarcity pricing works.
+ * Paying for Unrequested Add-Ons: Nitrogen tires, phantom paint protection packages, and pre-loaded security etchings get sold to people who fail to audit the quote, not people who set firm boundaries.
+ * Shopping While Desperate: Walking onto a lot because your car broke down yesterday and you must drive home today removes your primary negotiating chip: the ability to walk away.
+ * Making Impulse Decisions: Falling for a paint color, a trim level, or a test drive high—and signing before reviewing the full itemized breakdown at home.
+ * Never Setting a Real Budget: Not a target "monthly payment," but a total out-the-door number tied to verified personal finances, determined well before sitting in front of a desk designed to stretch that number.
+ * Overextending to Impress Others: Carrying a 72- or 84-month loan with negative equity rolled in to drive a badge that strains your monthly cash flow is not leverage; it is an avoidable liability.
+ * Ignoring the Rest of the Deal Structure: A deal is not just vehicle sales price. APR, money factor, manufacturer incentives, trade-in equity, doc fees, and loan term determine whether a transaction is actually sound. Securing a discount on sticker price while accepting an inflated interest rate is still a net loss.
+None of these issues require a state legislature or a dealership board to fix. They require shopper discipline. The concierge model treats a preparation problem like a labor problem—and charges you to do the work you already have the authority to handle.
+Taking Responsibility Is the Actual Leverage
+Every point on that list is completely within your control before you ever contact a dealer. You do not need a third party to establish a budget. You do not need an advocate to draw a line on dealer add-ons.
+Real structural pressure on automotive retail doesn't come from concierge phone calls. It comes from macro shifts: stricter regulatory enforcement against junk fees (like FTC pricing transparency actions), shifting inventory cycles that raise dealer floorplan interest costs, and—most importantly—an educated buying public that refuses to sign bad paper.
+The buyers who secure great terms aren't just the ones who outsourced the headache. They are the ones who did the homework, calculated their out-the-door ceiling, understood every line item on the buyer's order, and retained complete control of the transaction.
+This Is Exactly Why I Built Daashboard
+Daashboard.ai exists to make that structural preparation straightforward instead of overwhelming. It is not an intermediary broker, and it does not negotiate for you. It is the framework that organizes your search so you run the process yourself:
+ * Lock In Your Real Budget: Track a verified total cost limit rather than guessing against a moving monthly target.
+ * Compare True Out-the-Door Quotes: Place line-item dealer quotes side-by-side to expose dealer fees, adjusted markups, and accessories instantly.
+ * Audit Contracts Before Signing: Catch dealer-installed extras and rate bumps before they make it into the final finance contract.
+No lead-selling. No dealer kickbacks. The objective is to keep the buyer firmly in the driver's seat, rather than renting representation from someone else.
+What Actually Moves the Needle
+Advocacy services are not going to overhaul state franchise protections or force dealerships to abandon profit maximization. Educated, disciplined buyers will.
+Every consumer who establishes a hard budget, rejects arbitrary dealer add-ons, demands an itemized out-the-door worksheet, and walks away from non-transparent terms does more to reshape this retail market than any third-party fee ever could. Real leverage isn't purchased—it is built through preparation.
+FAQ
+Can car-buying advocate services change how dealerships operate?
+No. Concierge advocates represent a tiny fraction of the 15+ million new vehicles sold annually. Because they operate as downstream customers within the existing franchise framework, they cannot alter dealer profit incentives or state franchise protections.
+Why don't dealerships adopt transparent, fixed pricing across the board?
+Dealership economics are built on price discrimination and back-end F&I products (financing markups, warranties, and protection packages). A non-negotiable, flat-margin structure conflicts with the traditional franchised dealership revenue model.
+Why do dealer markups and junk add-ons persist?
+They persist because a significant segment of retail buyers continues to finance them without itemized review or pushback. Dealerships retain fees that convert consistently.
+What creates real negotiating leverage for a car buyer?
+Preparation and optionality. Knowing your exact out-the-door target, securing independent pre-approved financing, comparing multiple written quotes remotely, and having the discipline to walk away provide far more leverage than any conversational tactic.
+How does Daashboard differ from an advocate or broker service?
+Daashboard is a preparation tool, not a negotiation service. It gives buyers the organization, calculation tools, and side-by-side quote tracking needed to manage their own purchase transparently without handing personal data to dealers or paying third-party fees.

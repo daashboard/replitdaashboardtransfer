@@ -1,0 +1,12 @@
+- [Daashboard port — auth & data layer](daashboard-port.md) — Clerk replaces Supabase auth; supabase shim routes .from() calls to /api/db; all tables in Drizzle schema.
+- [API auth in production](api-auth-production.md) — rpcShim/QueryBuilder must send Bearer token explicitly; cookie-only auth fails in Replit's production proxy.
+- [Admin bootstrap](admin-bootstrap.md) — dev and prod DBs are separate; user_roles must be seeded independently; INITIAL_ADMIN_USER_ID env var triggers startup bootstrap when table is empty.
+- [Clerk live vs test environment](clerk-live-vs-test.md) — Replit swaps pk_test_→pk_live_ on publish; user IDs differ; always bootstrap by email (INITIAL_ADMIN_EMAIL) not by hardcoded test user ID.
+- [Finance accounting convention](finance-accounting-convention.md) — OTD, trade equity, loan, and lease results use shared shopper-facing definitions across calculators.
+- [PDF logo asset handling](pdf-logo-assets.md) — Canvas-based PDF exports must use bundled image URLs, not runtime asset-manifest URLs that can resolve to app HTML in preview.
+- [Stripe reconnection](stripe-reconnection.md) — reconnecting Stripe can create an empty sandbox; seed the lifetime product before validating checkout.
+- [Clerk profile updates](clerk-profile-updates.md) — managed Clerk rejects browser-side name updates; route identity changes through the authenticated backend client.
+- [Private direct uploads](private-direct-uploads.md) — bind signed uploads to an authenticated pending owner and deny reads until an owner ACL is applied.
+- [Component test cleanup](component-test-cleanup.md) — multi-case Vitest React tests may retain prior rendered trees; clean up explicitly between cases.
+- [Manual dealer outreach](manual-dealer-outreach.md) — Deal Room starts with editable copy-and-send drafts, without connecting to or sending through a mailbox.
+- [Deal Room OTD validation](deal-room-otd-validation.md) — enter dealer figures directly or prefill editable quote fields from a saved OTD calculation.

@@ -1,0 +1,1 @@
+ALTER TABLE public.foundation_videos ADD COLUMN IF NOT EXISTS transcript text;

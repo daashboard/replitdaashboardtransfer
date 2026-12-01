@@ -1,0 +1,29 @@
+modules = ["nodejs-24", "python-base-3.13", "postgresql-16"]
+[nix]
+modules = ["nodejs-24", "python-base-3.13"]
+channel = "stable-25_05"
+
+[deployment]
+router = "application"
+deploymentTarget = "autoscale"
+
+[deployment.postBuild]
+args = ["pnpm", "store", "prune"]
+env = { "CI" = "true" }
+
+[workflows]
+runButton = "Project"
+
+[agent]
+stack = "PNPM_WORKSPACE"
+expertMode = true
+
+[postMerge]
+path = "scripts/post-merge.sh"
+timeoutMs = 120000
+
+[userenv]
+
+[userenv.production]
+INITIAL_ADMIN_USER_ID = "user_3IDnaPsYBeubv8CSQW7bGuYfE5W"
+INITIAL_ADMIN_EMAIL = "hello@daashboard.ai"

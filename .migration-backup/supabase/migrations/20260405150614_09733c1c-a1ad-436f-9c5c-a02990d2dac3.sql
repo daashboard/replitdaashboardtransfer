@@ -1,0 +1,1 @@
+ALTER TABLE public.vehicle_profiles ADD COLUMN listing_url TEXT;
